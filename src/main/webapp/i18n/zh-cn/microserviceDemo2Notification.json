@@ -1,0 +1,30 @@
+{
+  "microserviceDemo2App": {
+    "microserviceDemo2Notification": {
+      "home": {
+        "title": "Notifications",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Notification",
+        "createOrEditLabel": "创建或编辑 Notification",
+        "search": "查找 Notification",
+        "notFound": "No Notifications found"
+      },
+      "created": "Notification {{ param }} 创建成功",
+      "updated": "Notification {{ param }} 更新成功",
+      "deleted": "Notification {{ param }} 删除成功",
+      "delete": {
+        "question": "你确定要删除 Notification {{ id }} 吗？"
+      },
+      "detail": {
+        "title": "Notification"
+      },
+      "id": "ID",
+      "date": "Date",
+      "details": "Details",
+      "sentDate": "Sent Date",
+      "format": "Format",
+      "userId": "User Id",
+      "productId": "Product Id"
+    }
+  }
+}

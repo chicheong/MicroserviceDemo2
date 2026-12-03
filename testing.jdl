@@ -14,5 +14,3 @@ enum NotificationType {
 paginate Notification with infinite-scroll
 service * with serviceClass
 dto * with mapstruct
-
-microservice Notification with notification

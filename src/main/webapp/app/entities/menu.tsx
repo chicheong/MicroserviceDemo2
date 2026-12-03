@@ -19,6 +19,9 @@ const EntitiesMenu = () => {
   return (
     <>
       {/* prettier-ignore */}
+      <MenuItem icon="asterisk" to="/microservicedemo2/notification">
+        <Translate contentKey="global.menu.entities.microserviceDemo2Notification" />
+      </MenuItem>
       {/* jhipster-needle-add-entity-to-menu - JHipster will add entities to the menu here */}
     </>
   );
